@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# YOLO model
+yolov8n.pt
+
+# Output video (too large for GitHub)
+output_tracking.mp4
